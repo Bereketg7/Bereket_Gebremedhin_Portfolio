@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#0b1320"/>
-  <path d="M32 8l5 18 19 8-19 6-5 16-5-16-19-6 19-8z" fill="#f5a524"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><clipPath id="a"><rect width="64" height="64" rx="14"/></clipPath><g clip-path="url(#a)"><g transform="rotate(-14 32 32)"><path fill="#1673cf" d="M-20-20h104v54H-20z"/><path fill="#6b3a17" d="M-20 34h104v54H-20z"/><path fill="#fff" d="M-20 32h104v4H-20z"/></g><path fill="#ffd21f" d="M8 29h16v6H8zM40 29h16v6H40zM29 29h6v6h-6z"/></g></svg>
